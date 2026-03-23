@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-03-23T09:15:02",
+  "instrument": "BANKNIFTY_56000_CE",
+  "decision": "EVALUATION_ONLY",
+  "decision_mode": "public_placeholder",
+  "logic_status": "intentionally_withheld",
+  "simulation": {
+    "engine": "public-placeholder-engine",
+    "mode": "public_placeholder",
+    "instrument": "BANKNIFTY_56000_CE",
+    "timestamp": "2026-03-23T09:15:02",
+    "expected_move": 0.0,
+    "probability_estimate": null,
+    "scenario_count": 0,
+    "parameter_set": "public-demo",
+    "evaluation_status": "placeholder_only",
+    "methodology_note": "Production SHRI simulation uses RQMC, stochastic-volatility modeling, and short-horizon option dynamics, but that logic is intentionally withheld from the public repository."
+  },
+  "rationale": "Placeholder evaluation only. The production SHRI decision policy and execution logic are intentionally withheld."
+}

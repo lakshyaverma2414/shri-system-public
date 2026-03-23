@@ -1,0 +1,23 @@
+{
+  "system_name": "shri-system-public",
+  "market": "NSE F&O",
+  "underlying": "BANKNIFTY",
+  "instrument_type": "options",
+  "strategy_theme": "volatility expansion",
+  "data_mode": "sample_tick_replay",
+  "stream": {
+    "topic": "sample-ticks",
+    "transport": "in-memory demo with Redis/Kafka-style boundaries"
+  },
+  "simulation": {
+    "engine": "StochasticEngine",
+    "mode": "public-placeholder",
+    "profile": "public-demo",
+    "notes": "Private RQMC and stochastic-volatility logic is intentionally excluded."
+  },
+  "execution": {
+    "signal_engine": "SignalEngine",
+    "neutral_action": "EVALUATION_ONLY"
+  },
+  "compliance_note": "No live broker connectivity, credentials, or proprietary trading logic are included."
+}
